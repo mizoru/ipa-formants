@@ -1,0 +1,616 @@
+[
+ {
+  "symbols": [
+   "i"
+  ],
+  "name": "Close front unrounded vowel",
+  "audio": "Close front unrounded vowel.ogg",
+  "formants": [
+   273.3970654922418,
+   2523.024415939591,
+   3314.885172994428,
+   3778.782372765984
+  ]
+ },
+ {
+  "symbols": [
+   "y"
+  ],
+  "name": "Close front rounded vowel",
+  "audio": "Close front rounded vowel.ogg",
+  "formants": [
+   287.2390591755688,
+   2081.115095813863,
+   2575.750861368366,
+   3371.22006822359
+  ]
+ },
+ {
+  "symbols": [
+   "y̫",
+   "yʷ",
+   "iʷ",
+   "y᫇"
+  ],
+  "name": "Close front protruded vowel",
+  "audio": "Close front protruded vowel.ogg",
+  "formants": [
+   314.6679819909332,
+   2047.7194841802152,
+   2821.044164709078,
+   3537.5364402804225
+  ]
+ },
+ {
+  "symbols": [
+   "ɨ"
+  ],
+  "name": "Close central unrounded vowel",
+  "audio": "Close central unrounded vowel.ogg",
+  "formants": [
+   383.98301751291496,
+   2256.7963844852507,
+   2912.218057582605,
+   3675.039575257984
+  ]
+ },
+ {
+  "symbols": [
+   "ʉ"
+  ],
+  "name": "Close central rounded vowel",
+  "audio": "Close central rounded vowel.ogg",
+  "formants": [
+   296.0485659160696,
+   1379.8321884292075,
+   2713.1618086997405,
+   3632.705138659262
+  ]
+ },
+ {
+  "symbols": [
+   "ɯ"
+  ],
+  "name": "Close back unrounded vowel",
+  "audio": "Close back unrounded vowel.ogg",
+  "formants": [
+   599.2730933793404,
+   1986.335116190239,
+   3156.298422127524,
+   4070.220228164426
+  ]
+ },
+ {
+  "symbols": [
+   "u"
+  ],
+  "name": "Close back rounded vowel",
+  "audio": "Close back rounded vowel.ogg",
+  "formants": [
+   440.97520319868937,
+   1934.617852128382,
+   3243.590677008203,
+   4384.921257009374
+  ]
+ },
+ {
+  "symbols": [
+   "u͍",
+   "ɯᵝ"
+  ],
+  "name": "Close back compressed vowel",
+  "audio": "Ja-U.oga",
+  "formants": [
+   499.7209303501465,
+   1653.486281975594,
+   2931.123438679869,
+   4215.12658339136
+  ]
+ },
+ {
+  "symbols": [
+   "ɪ",
+   "ɪ̟",
+   "i̞",
+   "e̝"
+  ],
+  "name": "Near-close near-front unrounded vowel",
+  "audio": "Near-close near-front unrounded vowel.ogg",
+  "formants": [
+   381.40062278189964,
+   2113.3465273963398,
+   2708.3920862431146,
+   3339.0992946644424
+  ]
+ },
+ {
+  "symbols": [
+   "ʏ",
+   "y̞",
+   "y˕",
+   "ø̝"
+  ],
+  "name": "Near-close near-front rounded vowel",
+  "audio": "Near-close near-front rounded vowel.ogg",
+  "formants": [
+   450.7454980865878,
+   1661.0356802969925,
+   2362.1733113790924,
+   3499.0294826062177
+  ]
+ },
+ {
+  "symbols": [
+   "ɪ̈",
+   "ɨ̞",
+   "ɘ̝"
+  ],
+  "name": "Near-close central unrounded vowel",
+  "audio": "Near-close central unrounded vowel.ogg",
+  "formants": [
+   1031.3034874474329,
+   2228.23050709326,
+   3196.670554962562,
+   4280.864884381322
+  ]
+ },
+ {
+  "symbols": [
+   "ʊ̈",
+   "ʊ̟",
+   "ʉ̞",
+   "ɵ̝"
+  ],
+  "name": "Near-close central rounded vowel",
+  "audio": "Near-close central rounded vowel2.ogg",
+  "formants": [
+   368.5473869143283,
+   1213.4805734358606,
+   2931.234186723793,
+   3969.1709326511977
+  ]
+ },
+ {
+  "symbols": [
+   "ɯ̞",
+   "ɯ̽"
+  ],
+  "name": "Near-close near-back unrounded vowel",
+  "audio": "Near-close near-back unrounded vowel.ogg",
+  "formants": [
+   635.9070544792111,
+   1564.7934309749467,
+   2706.7300624831396,
+   3516.19428007152
+  ]
+ },
+ {
+  "symbols": [
+   "ʊ",
+   "u̞",
+   "o̝"
+  ],
+  "name": "Near-close near-back rounded vowel",
+  "audio": "Near-close near-back rounded vowel.ogg",
+  "formants": [
+   451.76323296702674,
+   1117.8652533474644,
+   2894.1777215246525,
+   3516.3117748544832
+  ]
+ },
+ {
+  "symbols": [
+   "e"
+  ],
+  "name": "Close-mid front unrounded vowel",
+  "audio": "Close-mid front unrounded vowel.ogg",
+  "formants": [
+   380.37810457317903,
+   2518.1813243221354,
+   2929.9839738666537,
+   3891.3412351150055
+  ]
+ },
+ {
+  "symbols": [
+   "ø"
+  ],
+  "name": "Close-mid front rounded vowel",
+  "audio": "Close-mid front rounded vowel.ogg",
+  "formants": [
+   342.4347924698846,
+   1561.6013073774682,
+   2469.3759036099636,
+   3346.2082270321653
+  ]
+ },
+ {
+  "symbols": [
+   "ɘ",
+   "ɤ̈"
+  ],
+  "name": "Close-mid central unrounded vowel",
+  "audio": "Close-mid central unrounded vowel.ogg",
+  "formants": [
+   524.4377798406365,
+   1617.8521890138784,
+   2833.4261590198325,
+   3469.537415134685
+  ]
+ },
+ {
+  "symbols": [
+   "ɵ",
+   "ɵ̫",
+   "ɵʷ",
+   "ɘʷ"
+  ],
+  "name": "Close-mid central rounded vowel",
+  "audio": "Close-mid central rounded vowel.ogg",
+  "formants": [
+   459.63894883881386,
+   1077.691375975947,
+   2713.7647153731677,
+   3626.8582440628556
+  ]
+ },
+ {
+  "symbols": [
+   "ɤ"
+  ],
+  "name": "Close-mid back unrounded vowel",
+  "audio": "Close-mid back unrounded vowel.ogg",
+  "formants": [
+   501.4541541708261,
+   1530.6217987342138,
+   2882.8392570590863,
+   4038.225883210717
+  ]
+ },
+ {
+  "symbols": [
+   "o",
+   "o̫",
+   "oʷ",
+   "ɤʷ"
+  ],
+  "name": "Close-mid back rounded vowel",
+  "audio": "Close-mid back rounded vowel.ogg",
+  "formants": [
+   484.7858389588389,
+   2378.7444422288604,
+   3226.513298784299,
+   4944.281466981134
+  ]
+ },
+ {
+  "symbols": [
+   "e̞",
+   "ɛ̝"
+  ],
+  "name": "Mid front unrounded vowel",
+  "audio": "Mid front unrounded vowel.ogg",
+  "formants": [
+   827.6511932701362,
+   2076.2203004792104,
+   3008.850961894108,
+   3959.802637610971
+  ]
+ },
+ {
+  "symbols": [
+   "ø̞",
+   "œ̝"
+  ],
+  "name": "Mid front rounded vowel",
+  "audio": "Mid front rounded vowel.ogg",
+  "formants": [
+   708.7558826670654,
+   1812.305397302686,
+   2857.6910130432,
+   3951.9106939339877
+  ]
+ },
+ {
+  "symbols": [
+   "ə"
+  ],
+  "name": "Mid central vowel",
+  "audio": "Mid-central vowel.ogg",
+  "formants": [
+   698.1879482782832,
+   1447.9701171411364,
+   2910.428907400889,
+   3622.5382726997445
+  ]
+ },
+ {
+  "symbols": [
+   "ə̹",
+   "ɵ̞",
+   "ɞ̝"
+  ],
+  "name": "Mid central rounded vowel",
+  "audio": "Mid central rounded vowel.ogg",
+  "formants": [
+   731.7866974393191,
+   1837.4115282292528,
+   2823.7292145033184,
+   3825.2280006169017
+  ]
+ },
+ {
+  "symbols": [
+   "ɤ̞",
+   "ʌ̝"
+  ],
+  "name": "Mid back unrounded vowel",
+  "audio": "ɤ̞ IPA sound.opus",
+  "formants": [
+   678.2129139973429,
+   1744.7070541698738,
+   2880.2408572762415,
+   3987.101896530767
+  ]
+ },
+ {
+  "symbols": [
+   "o̞",
+   "ɔ̝"
+  ],
+  "name": "Mid back rounded vowel",
+  "audio": "Mid back rounded vowel.ogg",
+  "formants": [
+   855.1309317487824,
+   2115.542443517192,
+   3162.05551796432,
+   4284.620552595598
+  ]
+ },
+ {
+  "symbols": [
+   "ɛ"
+  ],
+  "name": "Open-mid front unrounded vowel",
+  "audio": "Open-mid front unrounded vowel.ogg",
+  "formants": [
+   600.5523656673861,
+   1943.6835647708135,
+   2771.25006828397,
+   3654.582007812263
+  ]
+ },
+ {
+  "symbols": [
+   "œ"
+  ],
+  "name": "Open-mid front rounded vowel",
+  "audio": "Open-mid front rounded vowel (2).ogg",
+  "formants": [
+   475.6311295062741,
+   1772.968321510745,
+   2472.102145048601,
+   3409.1651790779947
+  ]
+ },
+ {
+  "symbols": [
+   "ɜ"
+  ],
+  "name": "Open-mid central unrounded vowel",
+  "audio": "Open-mid central unrounded vowel.ogg",
+  "formants": [
+   631.2150057463344,
+   1482.6768360482502,
+   2657.1558098458427,
+   3378.781102763379
+  ]
+ },
+ {
+  "symbols": [
+   "ɞ"
+  ],
+  "name": "Open-mid central rounded vowel",
+  "audio": "Open-mid central rounded vowel.ogg",
+  "formants": [
+   975.2808419050771,
+   1950.3686982208371,
+   3243.6034730676424,
+   4098.17449867748
+  ]
+ },
+ {
+  "symbols": [
+   "ʌ"
+  ],
+  "name": "Open-mid back unrounded vowel",
+  "audio": "PR-open-mid back unrounded vowel2.ogg",
+  "formants": [
+   727.1565416118972,
+   1260.516078272094,
+   2936.7979064603537,
+   3780.5083155218704
+  ]
+ },
+ {
+  "symbols": [
+   "ɔ"
+  ],
+  "name": "Open-mid back rounded vowel",
+  "audio": "PR-open-mid back rounded vowel.ogg",
+  "formants": [
+   615.4496290958375,
+   978.7331323088175,
+   2859.406206756139,
+   3843.051773130699
+  ]
+ },
+ {
+  "symbols": [
+   "æ"
+  ],
+  "name": "Near-open front unrounded vowel",
+  "audio": "Near-open front unrounded vowel.ogg",
+  "formants": [
+   806.9021644342315,
+   1847.4339269633595,
+   2783.986031679719,
+   3969.152768719584
+  ]
+ },
+ {
+  "symbols": [
+   "ɐ"
+  ],
+  "name": "Near-open central vowel",
+  "audio": "Near-open central unrounded vowel.ogg",
+  "formants": [
+   688.5284368935003,
+   1245.9499733200155,
+   2643.91840374304,
+   3608.1424808209754
+  ]
+ },
+ {
+  "symbols": [
+   "ɐ̜",
+   "ɜ̞"
+  ],
+  "name": "Near-open central unrounded vowel",
+  "audio": "PR-near-open central unrounded vowel.ogg",
+  "formants": [
+   780.7928717150613,
+   1358.237217037023,
+   2790.4797955116496,
+   4075.8913087650467
+  ]
+ },
+ {
+  "symbols": [
+   "ɐ̹",
+   "ɞ̞"
+  ],
+  "name": "Near-open central rounded vowel",
+  "audio": "Near-open central rounded vowel.ogg",
+  "formants": [
+   752.952873850551,
+   1080.9116818518585,
+   2691.4073485750355,
+   3603.874290440916
+  ]
+ },
+ {
+  "symbols": [
+   "a",
+   "æ̞"
+  ],
+  "name": "Open front unrounded vowel",
+  "audio": "PR-open front unrounded vowel.ogg",
+  "formants": [
+   961.8314219967357,
+   1569.5847932705974,
+   2709.1354898463323,
+   3861.777318143664
+  ]
+ },
+ {
+  "symbols": [
+   "ɶ"
+  ],
+  "name": "Open front rounded vowel",
+  "audio": "Open front rounded vowel.ogg",
+  "formants": [
+   624.203183095172,
+   1414.2829265865219,
+   2463.916384006394,
+   4195.005952419525
+  ]
+ },
+ {
+  "symbols": [
+   "ä",
+   "a̠",
+   "ɑ̈",
+   "ɐ̞"
+  ],
+  "name": "Open central unrounded vowel",
+  "audio": "Open central unrounded vowel.ogg",
+  "formants": [
+   851.3155774502793,
+   1283.1423157864137,
+   2648.936963851362,
+   3599.4104758009994
+  ]
+ },
+ {
+  "symbols": [
+   "ɒ̈",
+   "ɶ̈"
+  ],
+  "name": "Open central rounded vowel",
+  "audio": "Open central rounded vowel.ogg",
+  "formants": [
+   802.5964600861179,
+   1208.9759747299868,
+   2976.5236081596236,
+   3624.0757191269918
+  ]
+ },
+ {
+  "symbols": [
+   "ɑ"
+  ],
+  "name": "Open back unrounded vowel",
+  "audio": "Open back unrounded vowel.ogg",
+  "formants": [
+   734.9150761099193,
+   1194.9899448222477,
+   2687.03574178301,
+   4039.2036721974932
+  ]
+ },
+ {
+  "audio": "Fr-en.ogg",
+  "symbols": [
+   "ɑ̃"
+  ],
+  "name": "Nasalized open back unrounded vowel",
+  "article": "Nasal vowel",
+  "formants": [
+   839.4568137227785,
+   1977.883784580149,
+   3342.4357676313016,
+   4239.218436921509
+  ]
+ },
+ {
+  "symbols": [
+   "ɒ"
+  ],
+  "name": "Open back rounded vowel",
+  "audio": "PR-open back rounded vowel.ogg",
+  "formants": [
+   680.8774811486534,
+   1105.1778590777487,
+   2903.703263179516,
+   3937.1371811157433
+  ]
+ },
+ {
+  "symbols": [
+   "ɚ",
+   "ɝ",
+   "ɹ̩",
+   "ɻ̍"
+  ],
+  "name": "R-colored vowel",
+  "audio": "En-us-er.ogg",
+  "formants": [
+   684.2190086881035,
+   1675.0482123974166,
+   2302.629873514609,
+   3794.2169963485135
+  ]
+ }
+]
